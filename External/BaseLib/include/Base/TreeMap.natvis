@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?> 
+<AutoVisualizer xmlns="http://schemas.microsoft.com/vstudio/debugger/natvis/2010">
+	<Type Name ="base::TreeMap&lt;*&gt;">
+		<DisplayString>
+			Count = {tree.count}
+		</DisplayString>
+		<Expand>
+			<Item Name="[Tree]">tree</Item>
+		</Expand>
+	</Type>
+</AutoVisualizer>

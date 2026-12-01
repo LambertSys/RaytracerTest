@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?> 
+<AutoVisualizer xmlns="http://schemas.microsoft.com/vstudio/debugger/natvis/2010">
+	<Type Name ="base::RBNode&lt;*&gt;">
+		<DisplayString>
+			Value = {value}, Type = {color}
+		</DisplayString>
+		<Expand>
+			<Item Name="[Value]">value</Item>
+			<Item Name="[Node color]">color</Item>
+			<Item Name="[Parent]">parent</Item>
+			<Item Name="[Left node]">left</Item>
+			<Item Name="[Right node]">right</Item>
+		</Expand>
+	</Type>
+	<Type Name ="base::RBTree&lt;*&gt;">
+		<DisplayString>
+			Count = {count}
+		</DisplayString>
+		<Expand>
+			<Item Name="[Elements Count]">count</Item>
+			<Item Name="[Root node]">rootNode</Item>
+		</Expand>
+	</Type>
+</AutoVisualizer>
